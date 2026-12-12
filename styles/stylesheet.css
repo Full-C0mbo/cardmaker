@@ -1,0 +1,24 @@
+#card-image {
+    width: 30%;
+    height: auto;
+    aspect-ratio: 5 / 7;
+    object-fit:scale-down;
+}
+
+.uploader {
+    display: none;
+}
+
+#card-file {
+    display: block;
+    width: 150px;
+    height: 35px;
+    margin: 5px 0;
+    background-color: rgb(78, 78, 141);
+
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    align-content: center;
+}
